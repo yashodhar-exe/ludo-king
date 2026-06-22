@@ -4,7 +4,10 @@ import Lobby from './components/Lobby.jsx';
 import Game from './components/Game.jsx';
 import { homePathStarts, startIndices } from './constants';
 
-const socket = io('http://localhost:3000');
+const SERVER_URL = import.meta.env.DEV ? 'http://localhost:3000' : 'https://ludo-king-cdc4.onrender.com';
+const socket = io(SERVER_URL, {
+  transports: ['websocket', 'polling']
+});
 
 function App() {
   const [playerId, setPlayerId] = useState('');
