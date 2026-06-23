@@ -710,11 +710,12 @@ body {
     font-size: 48px;
     font-weight: normal;
     color: var(--primary);
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
     margin-bottom: 8px;
 }
 
 .lobby-header p {
+    font-family: 'Roboto', sans-serif;
     font-size: 16px;
     color: var(--primary);
 }
@@ -739,7 +740,7 @@ body {
     font-size: 14px;
     font-weight: 700;
     border-radius: 4px;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
     justify-content: center;
     text-transform: uppercase;
 }
@@ -753,7 +754,7 @@ body {
     font-size: 14px;
     font-weight: 700;
     border-radius: 4px;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
     text-transform: uppercase;
     justify-content: center;
     display: flex;
@@ -811,7 +812,7 @@ body {
     background-color: #f5f0eb;
     outline: none;
     transition: border-color 0.2s;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
 }
 
 .input-group input:focus {
