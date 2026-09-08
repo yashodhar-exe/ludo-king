@@ -21,10 +21,10 @@ const startIndices = {
     'blue': 40
 };
 const homePathStarts = {
-    'red': 50,
-    'green': 11,
-    'yellow': 24,
-    'blue': 37
+    'red': 51,
+    'green': 12,
+    'yellow': 25,
+    'blue': 38
 };
 
 class LudoGame {
